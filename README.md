@@ -1,16 +1,113 @@
-# React + Vite
+# 💰 ExpenseIQ - Smart Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack expense tracking web application built with React, Node.js, Express, and MongoDB.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
+[Click here to view live demo](#) <!-- Add your Vercel link here -->
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📸 Screenshots
+<!-- Add screenshots here after deployment -->
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- ➕ Add income and expense transactions
+- 📊 Real-time balance, income and expense calculation
+- 🥧 Interactive pie chart showing spending by category
+- 🗂️ Filter transactions by All / Income / Expense
+- 🗑️ Delete any transaction
+- 📱 Fully responsive design (mobile, tablet, desktop)
+- 💾 Data stored in MongoDB Atlas cloud database
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🔧 Tech Stack
+
+### Frontend
+- React.js (Vite)
+- Recharts (pie chart)
+- Axios (API calls)
+- CSS (responsive design)
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose ODM
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js installed
+- MongoDB Atlas account
+
+### Installation
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/YOUR-USERNAME/expense-tracker.git
+cd expense-tracker
+```
+
+2. **Setup Backend**
+```bash
+cd backend
+npm install
+```
+
+Add your MongoDB URL in `server.js`:
+```js
+mongoose.connect("your-mongodb-url")
+```
+
+Run backend:
+```bash
+node server.js
+```
+
+3. **Setup Frontend**
+```bash
+cd ..
+npm install
+npm run dev
+```
+
+4. Open `http://localhost:5173` in your browser
+
+---
+
+## 📁 Project Structure
+
+```
+expense-tracker/
+├── backend/
+│   ├── package.json
+│   └── server.js        # Express server + MongoDB
+└── src/
+    └── App.jsx          # React frontend
+```
+
+---
+
+## 🔌 API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/transactions` | Get all transactions |
+| POST | `/api/transactions` | Add new transaction |
+| DELETE | `/api/transactions/:id` | Delete a transaction |
+
+---
+
+## 👨‍💻 Author
+
+**Prajwal Kawtherkar**
+- GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+
+---
+
+## 📄 License
+This project is open source and available under the [MIT License](LICENSE).
